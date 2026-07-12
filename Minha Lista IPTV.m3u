@@ -1,0 +1,46 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="TV Aberta",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",TV Gazeta
+https://live.eu-north-1a.cf.dmcdn.net/sec2(AGAaxz9hl0fSecx5J8y46Uuio3gAJMwmTezly2-IZnOygrycYxGlhOHYjW2teTDoeQBsaW7BQp685u7p1TvcA2NKJPOEIQLKbfUECSF_IexsxMkfPfi6vCwcGVH4RVkd)/dm/3/x8ttlxm/s/live-720.m3u8#cell=lcf-eu-north-1a
+
+#EXTINF:-1 group-title="TV Aberta",Rede Brasil
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",Band
+https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImYwOTQxYWZkLTIzOTAtNDBjMS05YzNkLWVkZTdiYjJhYzE4ZiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc4Mzg4OTU4MywibmJmIjoxNzgzODg5NTgzLCJleHAiOjE3ODY0ODE1ODMsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImYwOTQxYWZkLTIzOTAtNDBjMS05YzNkLWVkZTdiYjJhYzE4ZiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.hj_PVNtmvQ-PVRIF98iFD4aM0m5xupcvXQ744Iccdvo&uid=f0941afd-2390-40c1-9c3d-ede7bb2ac18f
+
+#EXTINF:-1 group-title="Religioso",TV Aparecida
+https://cdn-sp2.satlabscloud.com.br/TV_APARECIDA_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+
+#EXTINF:-1 group-title="Educação",TV Escola
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+
+#EXTINF:-1 group-title="TV Regional",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b2771072.m3u8
+
+#EXTINF:-1 group-title="TV Aberta",SBT
+https://dai.google.com/linear/hls/pa/event/gMpC1bOKSi2hTmwjxmVB0A/stream/2e2e538d-def8-4382-8259-f8504f309af4:SCL2/variant/0ded2e802add945e46654b5b8226ed9d/bandwidth/3860587.m3u8
+
+#EXTINF:-1 group-title="Agronegócio",Agro+
+https://cdnvipwaytv.multtv.tv.br:5443/0N-j-eJUaHmlvYfQqT2XJQ/1784063505/Agromais/tracks-v1a1/mono.ts.m3u8?expires=1784063505&md5=0N-j-eJUaHmlvYfQqT2XJQ
+
+#EXTINF:-1 group-title="TV a Cabo",Warner
+https://cdn-sp2.satlabscloud.com.br/WARNER_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+
+#EXTINF:-1 group-title="TV a Cabo",Adult Swin
+https://cdn-sp2.satlabscloud.com.br/TRUTV_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+
+#EXTINF:-1 group-title="TV a Cabo",Cartoon Network
+https://rdcstream.life/live/cartoonnetwork/index.m3u8
+
+#EXTINF:-1 group-title="TV a Cabo",HBO
+https://cdn-sp2.satlabscloud.com.br/HBO/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
+
+#EXTINF:-1 group-title="TV a Cabo",HBO+
+https://cdn-sp2.satlabscloud.com.br/HBO_PLUS/720p.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
